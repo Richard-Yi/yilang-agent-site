@@ -858,6 +858,36 @@
       word-break: break-all;
     }
 
+    .contact-item strong a {
+      color: var(--ink);
+      text-decoration: none;
+      transition: color .2s ease;
+    }
+
+    .contact-item strong a:hover {
+      color: var(--blue);
+      text-decoration: underline;
+    }
+
+    .contact-qr {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      padding: 0 30px 28px;
+    }
+
+    .contact-qr img {
+      border-radius: 12px;
+      box-shadow: var(--soft-shadow);
+    }
+
+    .contact-qr p {
+      margin: 0;
+      color: var(--text-3);
+      font-size: 13px;
+    }
+
     .mobile-menu { display: none; }
 
     @media (max-width: 1024px) {
@@ -907,6 +937,9 @@
       .contact-item {
         grid-template-columns: 1fr;
         gap: 4px;
+      }
+      .contact-qr {
+        padding: 0 20px 24px;
       }
       h1 { letter-spacing: -.05em; }
     }
@@ -1216,15 +1249,18 @@
       <div class="contact-dialog-head">
         <div>
           <h2 id="contactTitle">预约诊断</h2>
-          <p>请通过以下方式联系我们。当前为示例信息，正式上线前可替换为真实联系方式。</p>
+          <p>请通过以下方式联系我们，我们将在1个工作日内回复您。</p>
         </div>
         <button class="modal-close js-close-contact" type="button" aria-label="关闭联系信息">×</button>
       </div>
       <div class="contact-list">
         <div class="contact-item"><span>地址</span><strong>浙江省杭州市天堂 e 谷 3 号楼</strong></div>
-        <div class="contact-item"><span>邮箱</span><strong>xxxx@xx.xx</strong></div>
-        <div class="contact-item"><span>微信号</span><strong>wx_xxx</strong></div>
-        <div class="contact-item"><span>手机号码</span><strong>13xxxxxxxxx</strong></div>
+        <div class="contact-item"><span>邮箱</span><strong><a href="mailto:lgbest2002@yilang.tech">lgbest2002@yilang.tech</a></strong></div>
+        <div class="contact-item"><span>手机号码</span><strong><a href="tel:18858962578">18858962578</a></strong></div>
+      </div>
+      <div class="contact-qr">
+        <img src="wechat-qr.jpg" alt="微信二维码" width="180" height="180" />
+        <p>扫码添加微信咨询</p>
       </div>
     </div>
   </div>
